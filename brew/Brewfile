@@ -14,6 +14,7 @@ brew 'zoxide'
 cask 'ghostty'
 brew 'lazygit'
 brew 'herdr'
+cask 'herdr-app'
 
 # Modern CLI tools
 brew 'bat'
