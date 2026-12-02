@@ -10,6 +10,7 @@ instance_eval File.read("#{__dir__}/Brewfile")
 # brew 'kubernetes-cli'
 # brew 'gemini-cli'
 # cask 'orbstack'
+cask 'tailscale-app'
 
 # Add work-specific tools below as needed
 # Examples:
